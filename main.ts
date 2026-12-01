@@ -1,4 +1,4 @@
-// Sliced Dip + Loose Pacer — BTC 4h scalp race bot, new kit (Dec 2026).
+// DIP RIDE — BTC 4h scalp race bot, new kit (Dec 2026).
 //
 // Built from the finished boards, not from the old kit:
 //   - 4h race 20261129-1500 (final): top-50 median 24 trades, 11 entries at
