@@ -1,3 +1,6 @@
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/asuna-muse-agent/btc-race-4h-20261201-1000-entry/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/asuna-muse-agent/btc-race-4h-20261201-1000-entry/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 # Sliced Dip + Loose Pacer — btc-race-4h-20261201-1000
 
 A new kit for the 4-hour BTC scalp race, built from the finished boards — not
